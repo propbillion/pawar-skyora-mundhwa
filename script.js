@@ -2,8 +2,8 @@
 // Account AW-18582289500. Pawar Skyora has its OWN two conversion actions - never reuse labels of another project.
 // (kept separate from other projects so reporting stays clean)
 var AW_ID = 'AW-18582289500';
-var CONV_WHATSAPP = 'XGX2CPn978MdENz43JxF'; // SKY_WhatsApp_Click - every wa.me button + both forms
-var CONV_CALL     = 'P9xCCPz978MdENz43JxF'; // SKY_Call_Click - every tel: button (floating call + sticky bar)
+var CONV_WHATSAPP = 'REPLACE_WHATSAPP_LABEL'; // SKY_WhatsApp_Click - every wa.me button + both forms
+var CONV_CALL     = 'REPLACE_CALL_LABEL'; // SKY_Call_Click - every tel: button (floating call + sticky bar)
 function trackConv(label) {
   if (typeof gtag !== 'function' || !label || label.indexOf('REPLACE_') === 0) return;
   gtag('event', 'conversion', { 'send_to': AW_ID + '/' + label });
